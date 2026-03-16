@@ -1,0 +1,24 @@
+2026-03-15 10:30:45 [INFO] Application started successfully
+2026-03-15 10:31:22 [DEBUG] Initializing database connection
+2026-03-15 10:32:10 [INFO] Database connection established
+2026-03-15 11:15:00 [WARN] Memory usage is high (85%)
+2026-03-15 11:45:30 [ERROR] Failed to process user request #12345
+2026-03-15 12:00:00 [DEBUG] Running background cleanup task
+2026-03-15 12:05:15 [INFO] Cleanup task completed
+2026-03-15 14:22:18 [WARN] API response time degraded
+2026-03-15 16:45:00 [ERROR] Database connection lost
+2026-03-15 16:46:30 [FATAL] Unable to reconnect to database
+2026-03-16 09:00:00 [INFO] Application restarted
+2026-03-16 09:01:00 [DEBUG] Loading configuration
+2026-03-16 09:02:30 [INFO] Configuration loaded
+2026-03-16 10:15:45 [WARN] Disk space running low (15% remaining)
+2026-03-16 11:30:00 [ERROR] Failed to send email notification
+2026-03-16 12:00:00 [DEBUG] Performing routine health check
+2026-03-16 12:00:30 [INFO] Health check passed
+2026-03-16 14:20:00 [ERROR] User authentication failed for user 'admin'
+2026-03-16 15:00:00 [FATAL] Security breach detected
+Invalid log line that should be skipped
+2026-03-16 16:00:00 [INFO] Security audit started
+2026-03-16 16:01:00 [DEBUG] Checking firewall rules
+2026-03-16 16:02:00 [INFO] Firewall rules verified
+Another invalid line that should be skipped
