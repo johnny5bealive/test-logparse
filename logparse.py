@@ -121,6 +121,8 @@ def main():
                         help='Print count of entries per level instead of entries')
     parser.add_argument('--json', action='store_true',
                         help='Output matching entries as JSON array')
+    parser.add_argument('--pattern', type=str,
+                        help='Filter log messages by regex pattern')
 
     args = parser.parse_args()
 
@@ -129,6 +131,15 @@ def main():
 
     # Apply filters
     filtered_entries = filter_entries(entries, args.level, args.after, args.before)
+
+    # Apply regex pattern filter
+    if args.pattern:
+        try:
+            regex = re.compile(args.pattern)
+        except re.error as e:
+            print(f'Error: Invalid regex pattern: {e}', file=sys.stderr)
+            sys.exit(2)
+        filtered_entries = [e for e in filtered_entries if regex.search(e['message'])]
 
     # Handle --count option
     if args.count:
